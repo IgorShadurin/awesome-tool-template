@@ -57,42 +57,6 @@ npm run build
 npm start
 ```
 
-## Generate OG/Social Image (Codex)
-
-When you need the OG image in repo as `public/templateapp-og-image.png`, capture it as a square viewport:
-
-```text
-1) Open app at http://localhost:3001
-2) Set viewport to 1200x1200
-3) Take screenshot and save as `public/templateapp-og-image.png`
-```
-
-Codex/MCP instructions:
-
-```js
-// Open the page in MCP Chrome
-await mcp__chrome-devtools__new_page({ url: "http://localhost:3001" });
-
-// Force square viewport
-await mcp__chrome-devtools__resize_page({ width: 1200, height: 1200 });
-
-// Capture and save the final image
-await mcp__chrome-devtools__take_screenshot({
-  filePath: "public/templateapp-og-image.png",
-});
-
-// Close the page
-await mcp__chrome-devtools__close_page({ pageId: 2 }); // use the active page id shown in your browser session
-```
-
-Optional local verification (terminal):
-
-```bash
-sips -g pixelWidth -g pixelHeight public/templateapp-og-image.png
-```
-
-Keep only this file for the template hero/social image and do not keep an additional non-square variant.
-
 ## Environment setup
 
 - Copy the example environment file:
