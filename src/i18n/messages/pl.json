@@ -1,0 +1,16 @@
+{
+  "common": {
+    "appName": "Template App",
+    "appStoreAlt": "Pobierz {{appName}} w App Store",
+    "appStoreAltRu": "Download Template App on the App Store"
+  },
+  "navigation": {
+    "privacy": "Polityka prywatności",
+    "terms": "Warunki użytkowania",
+    "contact": "Kontakt",
+    "getApp": "Pobierz aplikację"
+  },
+  "footer": {
+    "rights": "Wszelkie prawa zastrzeżone."
+  }
+}

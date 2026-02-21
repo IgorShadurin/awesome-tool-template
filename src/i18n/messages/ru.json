@@ -1,0 +1,16 @@
+{
+  "common": {
+    "appName": "Template App",
+    "appStoreAlt": "Скачать {{appName}} в App Store",
+    "appStoreAltRu": "Скачать {{appName}} в App Store"
+  },
+  "navigation": {
+    "privacy": "Политика конфиденциальности",
+    "terms": "Условия использования",
+    "contact": "Связаться с нами",
+    "getApp": "Скачать приложение"
+  },
+  "footer": {
+    "rights": "Все права защищены."
+  }
+}

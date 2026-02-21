@@ -1,0 +1,16 @@
+{
+  "common": {
+    "appName": "Template App",
+    "appStoreAlt": "{{appName}} uygulamasını App Store'dan indirin",
+    "appStoreAltRu": "Download Template App on the App Store"
+  },
+  "navigation": {
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Koşulları",
+    "contact": "Bize Ulaşın",
+    "getApp": "Uygulamayı İndir"
+  },
+  "footer": {
+    "rights": "Tüm hakları saklıdır."
+  }
+}

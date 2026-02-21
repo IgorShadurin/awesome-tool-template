@@ -1,0 +1,14 @@
+# llms.txt — required fields
+
+This file must include only the metadata fields below for AI-readability and downstream tooling to parse the project correctly.
+
+- `project_name` (required): final public name used across pages and metadata.
+- `description` (required): one short sentence describing what the product is and what problem it solves.
+- `audience` (required): one sentence describing the target users.
+- `features` (required): 3-8 bullet points of implemented capabilities.
+- `locales` (required): list of locale codes supported in production (for example: `en, es, de, fr, tr, pt, it, pl, vi, ru`).
+- `entry_routes` (required): routes that exist in the product (for example: `/`, `/about`, `/contact`, `/privacy`, `/terms`).
+- `cta` (required): short text for the main conversion action (example: `Download-ready template`).
+- `launch_readiness` (required): short note stating if the template is production-ready and what still needs wiring.
+- `contact` (optional): support or sales email.
+- `legal` (optional): links to privacy and terms pages.

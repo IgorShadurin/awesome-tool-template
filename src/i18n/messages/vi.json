@@ -1,0 +1,16 @@
+{
+  "common": {
+    "appName": "Template App",
+    "appStoreAlt": "Tải {{appName}} trên App Store",
+    "appStoreAltRu": "Download Template App on the App Store"
+  },
+  "navigation": {
+    "privacy": "Chính sách riêng tư",
+    "terms": "Điều khoản dịch vụ",
+    "contact": "Liên hệ",
+    "getApp": "Tải ứng dụng"
+  },
+  "footer": {
+    "rights": "Tất cả quyền được bảo lưu."
+  }
+}

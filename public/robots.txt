@@ -1,0 +1,42 @@
+User-agent: *
+Allow: /
+
+# Disallow admin and private areas
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+Disallow: /private/
+
+# Disallow sensitive files
+Disallow: /*.json$
+Disallow: /*.env$
+Disallow: /*.log$
+
+# Allow CSS and JS files
+Allow: /_next/static/css/
+Allow: /_next/static/js/
+
+# Sitemap location
+Sitemap: https://template-app.local/sitemap.xml
+
+# Crawl delay (optional, adjust as needed)
+Crawl-delay: 1
+
+# Specific bot instructions
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: PinterestBot
+Allow: / 
